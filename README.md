@@ -19,7 +19,7 @@ cordova.plugins.ScreenGuard.setEventListener(function (e) {}, err); // iOS event
 ```json
 {
   "plugin": {
-    "url": "https://github.com/<you>/cordova-plugin-screenguard.git#1.0.0"
+    "url": "https://github.com/Lavanya-Kamal-Guru/cordova-plugin-screenguard.git#1.0.0"
   }
 }
 ```
